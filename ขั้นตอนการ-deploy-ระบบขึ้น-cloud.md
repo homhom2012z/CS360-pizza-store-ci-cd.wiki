@@ -28,7 +28,8 @@
 * `sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\`` `
 
 เมื่อทำครบทุกขั้นตอนแล้ว ก็สามารถเข้าผ่าน Public IPv4 address ได้
-![](https://cdn.discordapp.com/attachments/816625146377928716/890654832984199168/unknown.png)\
+
+![](https://cdn.discordapp.com/attachments/816625146377928716/890654832984199168/unknown.png)
 
 หน้าเว็ปเมื่อ deploy สำเร็จแล้ว 
 ![](https://cdn.discordapp.com/attachments/816625146377928716/890655035921428551/unknown.png)
