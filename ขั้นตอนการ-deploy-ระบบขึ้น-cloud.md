@@ -26,6 +26,7 @@
 10. ให้ permission เพื่อใช้งาน port 80 ด้วยคำสั่ง 
 
 ![](https://cdn.discordapp.com/attachments/816625146377928716/890655813830574120/unknown.png)
+
 สามารถ copy ได้ที่ : https://bit.ly/39DMMDb
 
 เมื่อทำครบทุกขั้นตอนแล้ว ก็สามารถเข้าผ่าน Public IPv4 address ได้
