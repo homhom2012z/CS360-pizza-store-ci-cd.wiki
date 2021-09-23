@@ -6,7 +6,7 @@
 3. connect ไปยัง EC2 instance ที่ได้เปิดไว้
 ![](https://cdn.discordapp.com/attachments/816625146377928716/890639388231491634/unknown.png)
 
-4. ทำการลง Git ด้วยคำสั่ง `sudo yum install git -y`
+4. อัพเดท instance ด้วย `sudo yum update -y` และทำการลง Git ด้วยคำสั่ง `sudo yum install git -y` 
 
 5. clone website ที่ต้องการ deploy มาลง ด้วยคำสั่ง `git clone https://github.com/homhom2012z/CS360_STINSE.git`
 
