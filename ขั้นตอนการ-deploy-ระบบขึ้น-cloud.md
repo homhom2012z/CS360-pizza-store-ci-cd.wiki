@@ -21,5 +21,9 @@
 
 8. cd ไปยัง folder client และพิมพ์  `npm install -f` และ `npm run build`
 
-9. cd ไปยัง folder backend และพิมพ์ `npm install` และ `npm start`
+9. cd ไปยัง folder backend และพิมพ์ `npm install`
+
+10. ให้ permission เพื่อใช้งาน port 80 ด้วยคำสั่ง 
+`sudo apt-get install libcap2-bin `
+`sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\`` `
  
