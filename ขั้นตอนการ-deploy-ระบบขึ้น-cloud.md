@@ -10,3 +10,12 @@
 
 5. clone website ที่ต้องการ deploy มาลง ด้วยคำสั่ง `git clone https://github.com/homhom2012z/CS360_STINSE.git`
 
+6. เปลี่ยน directory ไปที่ backend ใน folder ที่ clone มาด้วยคำสั่ง `cd CS360_STINSE/backend`
+
+7. ลง Node.js ด้วยคำสั่ง 
+     `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash`
+     `. ~/.nvm/nvm.sh`
+     `nvm install node`
+
+
+ 
