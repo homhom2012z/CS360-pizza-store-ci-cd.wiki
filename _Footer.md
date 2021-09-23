@@ -1,1 +1,0 @@
-![แมงก้า 2](https://cdn.discordapp.com/attachments/703253611320442991/890525396863426620/szLDBn4nVYwAAAABJRU5ErkJggg.png)![แมงก้า](https://cdn.discordapp.com/attachments/703253611320442991/890525070588543026/wGawopTB4aDjQAAAABJRU5ErkJggg.png)
