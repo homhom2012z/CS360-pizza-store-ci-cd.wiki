@@ -21,7 +21,6 @@
 7.3 `nvm install node`
 
 8. แก้pathของnode.js และ npmให้sudoสามารถใช้ได้ 
-`sudo ln -s ~/.nvm/versions/node/v16.10.0/bin/node /bin/node`
-`sudo ln -s ~/.nvm/versions/node/v16.10.0/bin/npm /bin/npm`
+`sudo ln -s ~/.nvm/versions/node/v16.10.0/bin/node /bin/node` `sudo ln -s ~/.nvm/versions/node/v16.10.0/bin/npm /bin/npm`
 
  
