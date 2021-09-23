@@ -10,20 +10,17 @@
 
 5. clone website ที่ต้องการ deploy มาลง ด้วยคำสั่ง `git clone https://github.com/homhom2012z/CS360_STINSE.git`
 
-6. เปลี่ยน directory ไปที่ backend ใน folder ที่ clone มาด้วยคำสั่ง `cd CS360_STINSE/backend`
-
-7. ลง Node.js ด้วยคำสั่ง 
-
+6. ลง Node.js ด้วยคำสั่ง 
 * `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash`
 *  `. ~/.nvm/nvm.sh`
 *  `nvm install node`
 
-8. แก้pathของnode.js และ npmให้sudoสามารถใช้ได้ 
+7. แก้pathของnode.js และ npmให้sudoสามารถใช้ได้ 
 * `sudo ln -s ~/.nvm/versions/node/v16.10.0/bin/node /bin/node` 
 * `sudo ln -s ~/.nvm/versions/node/v16.10.0/bin/npm /bin/npm`
 
-9. cd ไปยังfolder backend และพิมพ์ `npm install`
-10. cd ไปยังfolder client และพิมพ์  `npm install -f && npm run build`
+8. cd ไปยังfolder backend และพิมพ์ `npm install`
+9. cd ไปยังfolder client และพิมพ์  `npm install -f && npm run build`
 
 
  
