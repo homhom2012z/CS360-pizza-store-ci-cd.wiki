@@ -19,8 +19,7 @@
 * `sudo ln -s ~/.nvm/versions/node/v16.10.0/bin/node /bin/node` 
 * `sudo ln -s ~/.nvm/versions/node/v16.10.0/bin/npm /bin/npm`
 
-8. cd ไปยังfolder backend และพิมพ์ `npm install`
-9. cd ไปยังfolder client และพิมพ์  `npm install -f && npm run build`
+8. cd ไปยัง folder client และพิมพ์  `npm install -f` และ `npm run build`
 
-
+9. cd ไปยัง folder backend และพิมพ์ `npm install` และ `npm start`
  
