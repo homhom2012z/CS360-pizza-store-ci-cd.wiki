@@ -13,9 +13,9 @@
 6. เปลี่ยน directory ไปที่ backend ใน folder ที่ clone มาด้วยคำสั่ง `cd CS360_STINSE/backend`
 
 7. ลง Node.js ด้วยคำสั่ง 
-    7.1 `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash`
-    7.2 `. ~/.nvm/nvm.sh`
-    7.3 `nvm install node`
+7.1 `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash`
+7.2 `. ~/.nvm/nvm.sh`
+7.3 `nvm install node`
 
 
  
