@@ -24,6 +24,12 @@
 9. cd ไปยัง folder backend และพิมพ์ `npm install`
 
 10. ให้ permission เพื่อใช้งาน port 80 ด้วยคำสั่ง 
-`sudo apt-get install libcap2-bin `
-`sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\`` `
+* `sudo apt-get install libcap2-bin `
+* `sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\`` `
+
+เมื่อทำครบทุกขั้นตอนแล้ว ก็สามารถเข้าผ่าน Public IPv4 address ได้
+![](https://cdn.discordapp.com/attachments/816625146377928716/890654832984199168/unknown.png)\
+
+หน้าเว็ปเมื่อ deploy สำเร็จแล้ว 
+![](https://cdn.discordapp.com/attachments/816625146377928716/890655035921428551/unknown.png)
  
