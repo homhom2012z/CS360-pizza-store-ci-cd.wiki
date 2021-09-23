@@ -23,13 +23,19 @@
 
 9. cd ไปยัง folder backend และพิมพ์ `npm install`
 
+9.1. สร้าง Environment Variables (**.env**) ใน folder backend สำหรับการ config ค่าต่างๆของระบบ
+* NODE_ENV='production'
+
+![](https://cdn.discordapp.com/attachments/727415411305349160/890689870144622652/unknown.png)
+
 10. ให้ permission เพื่อใช้งาน port 80 ด้วยคำสั่ง 
 
 ![](https://cdn.discordapp.com/attachments/816625146377928716/890655813830574120/unknown.png)
 
 สามารถ copy ได้ที่ : https://bit.ly/39DMMDb
 
-เมื่อทำครบทุกขั้นตอนแล้ว ก็สามารถเข้าผ่าน Public IPv4 address ได้
+เมื่อทำครบทุกขั้นตอนแล้ว ให้ทำการ cd มาอยู่ที่ directory หลัก(CS360_STINSE) แล้วทำการรันคำสั่ง
+* `sudo npm start` ก็สามารถเข้าผ่าน Public IPv4 address ได้
 
 ![](https://cdn.discordapp.com/attachments/816625146377928716/890654832984199168/unknown.png)
 
