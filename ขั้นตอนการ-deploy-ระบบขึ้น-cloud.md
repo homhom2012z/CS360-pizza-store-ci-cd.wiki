@@ -1,3 +1,12 @@
-1. ทำการสร้าง EC2 Instance
+1. ทำการสร้าง EC2 Instance Amazon Linux 2 AMI (t2.micro)
+
 2. ทำการเพิ่ม Inbound rules ชนิด HTTP 
 ![](https://cdn.discordapp.com/attachments/816625146377928716/890638387827077200/unknown.png)
+
+3. connect ไปยัง EC2 instance ที่ได้เปิดไว้
+![](https://cdn.discordapp.com/attachments/816625146377928716/890639388231491634/unknown.png)
+
+4. ทำการลง Git ด้วยคำสั่ง `sudo yum install git -y`
+
+5. clone website ที่ต้องการ deploy มาลง ด้วยคำสั่ง `git clone https://github.com/homhom2012z/CS360_STINSE.git`
+
