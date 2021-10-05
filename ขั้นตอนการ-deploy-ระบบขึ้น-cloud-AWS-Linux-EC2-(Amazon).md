@@ -24,7 +24,6 @@
 9. cd ไปยัง folder backend และพิมพ์ `npm install`
 
 9.1. สร้าง Environment Variables (**.env**) ใน folder backend สำหรับการ config ค่าต่างๆของระบบ
-* NODE_ENV='production'
 
 ![](https://cdn.discordapp.com/attachments/727415411305349160/890689870144622652/unknown.png)
 
