@@ -45,6 +45,8 @@ STRIPE_SECRET_KEY='sk_test_51JYvaEAaHCQK07VHWf9EpEsCN3H1TwV2fatg78pp2YU076mSSpRc
 
 10. ให้ permission เพื่อใช้งาน port 80 ด้วยคำสั่ง 
 
+![](https://cdn.discordapp.com/attachments/727415411305349160/894797726871609354/unknown.png)
+
 - sudo yum install libcap2-bin
 - sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\``
 
