@@ -63,3 +63,5 @@
 - รัน Instance และเชื่อมต่อกับ Instance
 - คัดลอกคำสั่งวาง รอจนกว่าจะขึ้นสถานะ **Server starting**
 - พร้อมใช้งาน สามารถเข้าถึงหน้าเว็บไซต์ได้ที่ Public IPV4 address
+
+![](https://media.discordapp.net/attachments/727415411305349160/894954762158608395/unknown.png?width=565&height=676)
