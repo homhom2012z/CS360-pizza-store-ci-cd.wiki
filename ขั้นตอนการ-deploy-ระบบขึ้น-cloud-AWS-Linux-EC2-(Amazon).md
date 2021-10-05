@@ -29,6 +29,7 @@
 
 ใช้คำสั่ง nano .env
 แล้วคัดลอกจากลิ้งด้านล่างใส่ไฟล์ .env ได้เลย
+
 [.env](https://raw.githubusercontent.com/homhom2012z/CS360_STINSE_COMMANDS/main/.env)
 
 *จัดเรียงบรรทัดให้เหมือนกับรูปด้วยนะครับ
