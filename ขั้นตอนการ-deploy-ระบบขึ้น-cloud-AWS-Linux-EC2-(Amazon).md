@@ -58,4 +58,7 @@
 
 `curl -sL -o install.sh https://bit.ly/3a4Bf03 && chmod 775 install.sh && ./install.sh`
 
-เปิด EC2 คัดลอกคำสั่งวาง รอจนกว่าจะขึ้นสถานะ **Server starting** พร้อมใช้งาน สามารถเข้าถึงหน้าเว็บไซต์ได้ที่ Public IPV4 address
+- ทำการสร้าง EC2 Instance Amazon Linux 2 AMI (t2.micro)
+- ทำการเพิ่ม Inbound rules ชนิด HTTP เลือก CIRD เป็น 0.0.0.0/0
+- รัน Instance และเชื่อมต่อกับ Instance
+- คัดลอกคำสั่งวาง รอจนกว่าจะขึ้นสถานะ **Server starting** พร้อมใช้งาน สามารถเข้าถึงหน้าเว็บไซต์ได้ที่ Public IPV4 address
