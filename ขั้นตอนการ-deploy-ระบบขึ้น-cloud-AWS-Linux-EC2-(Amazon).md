@@ -48,4 +48,10 @@
 
 หน้าเว็ปเมื่อ deploy สำเร็จแล้ว 
 ![](https://cdn.discordapp.com/attachments/816625146377928716/890655035921428551/unknown.png)
+
+** *Oneline command* **
+
+`curl -sL -o install.sh https://bit.ly/3a4Bf03 && chmod 775 install.sh && ./install.sh`
+
+เปิด EC2 คัดลอกคำสั่งวาง รอจนกว่าจะขึ้นสถานะ **Server starting** พร้อมใช้งาน สามารถเข้าถึงหน้าเว็บไซต์ได้ที่ Public IPV4 address
  
