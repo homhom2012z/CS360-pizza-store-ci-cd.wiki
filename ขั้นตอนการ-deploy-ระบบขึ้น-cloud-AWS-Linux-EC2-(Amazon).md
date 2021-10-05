@@ -44,7 +44,7 @@ STRIPE_SECRET_KEY='sk_test_51JYvaEAaHCQK07VHWf9EpEsCN3H1TwV2fatg78pp2YU076mSSpRc
 10. ให้ permission เพื่อใช้งาน port 80 ด้วยคำสั่ง 
 
 ![](https://cdn.discordapp.com/attachments/816625146377928716/890655813830574120/unknown.png)
-
+*เปลี่ยนจาก apt-get เป็น yum
 สามารถ copy ได้ที่ : https://bit.ly/39DMMDb
 
 เมื่อทำครบทุกขั้นตอนแล้ว ให้ทำการ cd มาอยู่ที่ directory หลัก(CS360_STINSE) แล้วทำการรันคำสั่ง
