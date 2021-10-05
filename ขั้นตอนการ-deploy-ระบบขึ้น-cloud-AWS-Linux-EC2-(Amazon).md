@@ -41,7 +41,7 @@
 ![](https://cdn.discordapp.com/attachments/727415411305349160/894797726871609354/unknown.png)
 - sudo yum install libcap2-bin (เปลี่ยน apt-get เป็น yum)
 - บรรทัดที่2 copyในlinkเลยครับ
-สามารถ copy ได้ที่ : https://bit.ly/39DMMDb
+สามารถ copy ได้ที่ : [Fix port 80](https://raw.githubusercontent.com/homhom2012z/CS360_STINSE_COMMANDS/main/fix_port_80.txt)
 
 เมื่อทำครบทุกขั้นตอนแล้ว ให้ทำการ cd มาอยู่ที่ directory หลัก(CS360_STINSE) แล้วทำการรันคำสั่ง
 * `sudo npm start` ก็สามารถเข้าผ่าน Public IPv4 address ได้
