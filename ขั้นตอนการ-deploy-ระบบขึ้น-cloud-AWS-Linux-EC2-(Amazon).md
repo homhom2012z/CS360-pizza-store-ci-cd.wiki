@@ -27,6 +27,7 @@
 * NODE_ENV='production'
 
 ![](https://cdn.discordapp.com/attachments/727415411305349160/890689870144622652/unknown.png)
+
 คำสั่ง nano .env
 แล้วคัดลอกใส่ text ข้างล่างใส่ไฟล์.env ได้เลย
 
