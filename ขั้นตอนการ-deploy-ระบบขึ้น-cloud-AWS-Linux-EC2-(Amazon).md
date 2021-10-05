@@ -29,7 +29,6 @@
 
 ใช้คำสั่ง nano .env
 แล้วคัดลอกจากลิ้งด้านล่างใส่ไฟล์ .env ได้เลย
-
 [.env](https://raw.githubusercontent.com/homhom2012z/CS360_STINSE_COMMANDS/main/.env)
 
 *จัดเรียงบรรทัดให้เหมือนกับรูปด้วยนะครับ
@@ -43,7 +42,6 @@
 
 เมื่อทำครบทุกขั้นตอนแล้ว ให้ทำการ cd มาอยู่ที่ directory หลัก(CS360_STINSE) แล้วทำการรันคำสั่ง
 * `sudo npm start` ก็สามารถเข้าผ่าน Public IPv4 address ได้
-
 ![](https://cdn.discordapp.com/attachments/816625146377928716/890654832984199168/unknown.png)
 
 หน้าเว็ปเมื่อ deploy สำเร็จแล้ว 
