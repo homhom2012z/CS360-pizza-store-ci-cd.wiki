@@ -38,7 +38,7 @@
 
 10. ให้ permission เพื่อใช้งาน port 80 ด้วยคำสั่ง 
 
-![](https://cdn.discordapp.com/attachments/727415411305349160/894797726871609354/unknown.png)
+![](https://cdn.discordapp.com/attachments/727415411305349160/894800269597114438/unknown.png)
 - sudo yum install libcap2-bin (เปลี่ยน apt-get เป็น yum)
 - บรรทัดที่2 copyในlinkเลยครับ
 สามารถ copy ได้ที่ : [Fix port 80](https://raw.githubusercontent.com/homhom2012z/CS360_STINSE_COMMANDS/main/fix_port_80.txt)
