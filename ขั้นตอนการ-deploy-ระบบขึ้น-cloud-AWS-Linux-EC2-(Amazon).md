@@ -41,14 +41,17 @@ STRIPE_SECRET_KEY='sk_test_51JYvaEAaHCQK07VHWf9EpEsCN3H1TwV2fatg78pp2YU076mSSpRc
 
 *จัดเรียงบรรทัดให้เหมือนกับรูปด้วยนะครับ
 
+หรือคัดลอกได้จากลิ้งด้านล่าง
+
+[.env](https://raw.githubusercontent.com/homhom2012z/CS360_STINSE_COMMANDS/main/.env)
+
 แล้วใช้คำสั่ง cd ..
 
 10. ให้ permission เพื่อใช้งาน port 80 ด้วยคำสั่ง 
 
 ![](https://cdn.discordapp.com/attachments/727415411305349160/894797726871609354/unknown.png)
 - sudo yum install libcap2-bin (เปลี่ยน apt-get เป็น yum)
-- บรรทัดที่ 2 copy ใน link เลยครับ
-
+- บรรทัดที่2 copyในlinkเลยครับ
 สามารถ copy ได้ที่ : https://bit.ly/39DMMDb
 
 เมื่อทำครบทุกขั้นตอนแล้ว ให้ทำการ cd มาอยู่ที่ directory หลัก(CS360_STINSE) แล้วทำการรันคำสั่ง
