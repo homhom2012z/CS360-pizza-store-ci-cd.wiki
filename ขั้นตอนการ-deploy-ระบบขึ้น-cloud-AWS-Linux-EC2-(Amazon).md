@@ -39,6 +39,8 @@ CLOUD_SECRET=dLc8ip1rrQUAIx85bmttmjGx7kM
 REACT_APP_STRIPE_KEY='pk_test_51JYvaEAaHCQK07VH2gEqIiXg0T5HMSaQls57rEVzMFRSLkD0r3dBXx4fRzgeAfP9RoxtGNZ0EQpfbqLiP6aHjxNq00vDYXhkcb'
 STRIPE_SECRET_KEY='sk_test_51JYvaEAaHCQK07VHWf9EpEsCN3H1TwV2fatg78pp2YU076mSSpRcfNS9JETicoBUdKT5xycdGaXAdORGTPAxE9eK00bz9WwVoG'
 
+*จัดเรียงบรรทัดให้เหมือนกับรูปด้วยนะครับ
+
 แล้วใช้คำสั่ง cd ..
 
 10. ให้ permission เพื่อใช้งาน port 80 ด้วยคำสั่ง 
