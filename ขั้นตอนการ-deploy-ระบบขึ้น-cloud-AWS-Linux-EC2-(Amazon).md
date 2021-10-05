@@ -1,3 +1,5 @@
+### **วิธีที่ 1 Step by Step**
+
 1. ทำการสร้าง EC2 Instance Amazon Linux 2 AMI (t2.micro)
 
 2. ทำการเพิ่ม Inbound rules ชนิด HTTP 
