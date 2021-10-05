@@ -28,7 +28,7 @@
 ![](https://cdn.discordapp.com/attachments/727415411305349160/890689870144622652/unknown.png)
 
 ใช้คำสั่ง nano .env
-แล้วคัดลอกจากลิ้งด้านล่าง ข้างล่างใส่ไฟล์ .env ได้เลย
+แล้วคัดลอกจากลิ้งด้านล่างใส่ไฟล์ .env ได้เลย
 
 [.env](https://raw.githubusercontent.com/homhom2012z/CS360_STINSE_COMMANDS/main/.env)
 
