@@ -28,8 +28,8 @@
 
 ![](https://cdn.discordapp.com/attachments/727415411305349160/890689870144622652/unknown.png)
 
-คำสั่ง nano .env
-แล้วคัดลอกใส่ text ข้างล่างใส่ไฟล์.env ได้เลย
+ใช้คำสั่ง nano .env
+แล้วคัดลอกใส่ text ข้างล่างใส่ไฟล์ .env ได้เลย
 
 SECRET=cs360_secret_key
 DB_URL=mongodb+srv://admin:1@cluster0.qni0p.mongodb.net/myFirstDatabase?retryWrites=true&w=majority
@@ -39,6 +39,8 @@ CLOUD_API=832747424543347
 CLOUD_SECRET=dLc8ip1rrQUAIx85bmttmjGx7kM
 REACT_APP_STRIPE_KEY='pk_test_51JYvaEAaHCQK07VH2gEqIiXg0T5HMSaQls57rEVzMFRSLkD0r3dBXx4fRzgeAfP9RoxtGNZ0EQpfbqLiP6aHjxNq00vDYXhkcb'
 STRIPE_SECRET_KEY='sk_test_51JYvaEAaHCQK07VHWf9EpEsCN3H1TwV2fatg78pp2YU076mSSpRcfNS9JETicoBUdKT5xycdGaXAdORGTPAxE9eK00bz9WwVoG'
+
+แล้วใช้คำสั่ง cd ..
 
 10. ให้ permission เพื่อใช้งาน port 80 ด้วยคำสั่ง 
 
