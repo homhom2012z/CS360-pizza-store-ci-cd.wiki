@@ -47,9 +47,8 @@ STRIPE_SECRET_KEY='sk_test_51JYvaEAaHCQK07VHWf9EpEsCN3H1TwV2fatg78pp2YU076mSSpRc
 
 ![](https://cdn.discordapp.com/attachments/727415411305349160/894797726871609354/unknown.png)
 
-- sudo yum install libcap2-bin
-- sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\``
-
+- sudo yum install libcap2-bin (เปลี่ยน apt-get เป็น yum)
+- บรรทัดที่2 copyในlikeเลยครับ
 
 สามารถ copy ได้ที่ : https://bit.ly/39DMMDb
 
